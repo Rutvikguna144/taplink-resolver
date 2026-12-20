@@ -1,0 +1,11 @@
+{
+  "demo-cafe": {
+    "name": "Sample Café", "mode": "page",
+    "links": { "review": "https://example.com/reviews", "contact": "https://example.org/contact" }
+  },
+  "demo-direct": {
+    "name": "Sample Store", "mode": "direct",
+    "destination": "https://example.com/store"
+  },
+  "demo-paused": { "name": "Sample Salon", "mode": "paused" }
+}
